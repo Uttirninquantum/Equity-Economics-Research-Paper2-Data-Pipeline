@@ -1,0 +1,25 @@
+Codebook – Created 05/21/2026
+Dataset: ACSPUMS5Y2024
+
+Variables: 
+
+User created variables: 
+PWGTP"
+"WGTP"
+"HINS4"
+"ADJINC"
+"ESR"
+"SCHL"
+"POVPIP"
+"GRPIP"
+"OCPIP"
+"FINCP"
+"HINCP"
+"OIP"
+"PAP"
+"PINCP"
+"WAGP"
+"INTP"
+"SEMP
+
+
