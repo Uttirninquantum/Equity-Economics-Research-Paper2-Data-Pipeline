@@ -1,0 +1,1030 @@
+Reference
+Number            Year  Variable Description                                                                               Question Name               
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+R00001.00         1997  PUBID, YOUTH CASE IDENTIFICATION CODE                                                              PUBID                       
+R05363.00         1997  KEY!SEX, RS SEX (SYMBOL)                                                                           KEY!SEX                     
+R05364.01         1997  KEY!BDATE, RS BIRTHDATE MONTH/YEAR (SYMBOL)                                                        KEY!BDATE_M                 
+R05364.02         1997  KEY!BDATE, RS BIRTHDATE MONTH/YEAR (SYMBOL)                                                        KEY!BDATE_Y                 
+R12358.00         1997  SAMPLE TYPE.  CROSS-SECTIONAL OR OVERSAMPLE                                                        CV_SAMPLE_TYPE              
+R14826.00         1997  KEY!RACE_ETHNICITY, COMBINED RACE AND ETHNICITY (SYMBOL)                                           KEY!RACE_ETHNICITY          
+U62236.00         2023  YEMP, EMPLOYER 01 MILITARY PAY GRADE (ROS ITEM)                                                    YEMP_MILPAY.01              
+U62237.00         2023  YEMP, EMPLOYER 02 MILITARY PAY GRADE (ROS ITEM)                                                    YEMP_MILPAY.02              
+U62238.00         2023  YEMP, EMPLOYER 03 MILITARY PAY GRADE (ROS ITEM)                                                    YEMP_MILPAY.03              
+U62239.00         2023  YEMP, EMPLOYER 04 MILITARY PAY GRADE (ROS ITEM)                                                    YEMP_MILPAY.04              
+U62240.00         2023  YEMP, EMPLOYER 01 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.01                 
+U62241.00         2023  YEMP, EMPLOYER 02 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.02                 
+U62242.00         2023  YEMP, EMPLOYER 03 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.03                 
+U62243.00         2023  YEMP, EMPLOYER 04 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.04                 
+U62244.00         2023  YEMP, EMPLOYER 05 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.05                 
+U62245.00         2023  YEMP, EMPLOYER 06 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.06                 
+U62246.00         2023  YEMP, EMPLOYER 07 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.07                 
+U62247.00         2023  YEMP, EMPLOYER 08 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.08                 
+U62248.00         2023  YEMP, EMPLOYER 09 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.09                 
+U62249.00         2023  YEMP, EMPLOYER 10 CLASS OF WORKER (ROS ITEM)                                                       YEMP_COW.10                 
+U62250.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 01 (ROS ITEM)                             YEMP_INDCODE-2002.01        
+U62251.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 02 (ROS ITEM)                             YEMP_INDCODE-2002.02        
+U62252.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 03 (ROS ITEM)                             YEMP_INDCODE-2002.03        
+U62253.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 04 (ROS ITEM)                             YEMP_INDCODE-2002.04        
+U62254.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 05 (ROS ITEM)                             YEMP_INDCODE-2002.05        
+U62255.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 06 (ROS ITEM)                             YEMP_INDCODE-2002.06        
+U62256.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 07 (ROS ITEM)                             YEMP_INDCODE-2002.07        
+U62257.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 08 (ROS ITEM)                             YEMP_INDCODE-2002.08        
+U62258.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 09 (ROS ITEM)                             YEMP_INDCODE-2002.09        
+U62259.00         2023  YEMP, TYPE OF BUS OR INDUSTRY CODE (2002 CENSUS 4-DIGIT) 10 (ROS ITEM)                             YEMP_INDCODE-2002.10        
+U62260.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 01 (ROS ITEM)                                      YEMP_OCCODE-2002.01         
+U62261.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 02 (ROS ITEM)                                      YEMP_OCCODE-2002.02         
+U62262.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 03 (ROS ITEM)                                      YEMP_OCCODE-2002.03         
+U62263.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 04 (ROS ITEM)                                      YEMP_OCCODE-2002.04         
+U62264.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 05 (ROS ITEM)                                      YEMP_OCCODE-2002.05         
+U62265.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 06 (ROS ITEM)                                      YEMP_OCCODE-2002.06         
+U62266.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 07 (ROS ITEM)                                      YEMP_OCCODE-2002.07         
+U62267.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 08 (ROS ITEM)                                      YEMP_OCCODE-2002.08         
+U62268.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 09 (ROS ITEM)                                      YEMP_OCCODE-2002.09         
+U62269.00         2023  YEMP, OCCUPATION/JOB CODE (2002 CENSUS 4-DIGIT) 10 (ROS ITEM)                                      YEMP_OCCODE-2002.10         
+U63347.00         2023  NEWSCHOOL, GED STATUS OF COLLEGE ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                NEWSCHOOL_GED.01            
+U63348.00         2023  NEWSCHOOL, GED STATUS OF COLLEGE ENROLLMENT IN SCHOOL 02 (ROS ITEM)                                NEWSCHOOL_GED.02            
+U63349.00         2023  NEWSCHOOL, GED STATUS OF COLLEGE ENROLLMENT IN SCHOOL 03 (ROS ITEM)                                NEWSCHOOL_GED.03            
+U63350.00         2023  NEWSCHOOL, REASON LEFT SCHOOL (ROS ITEM)                                                           NEWSCHOOL_LEFT.01           
+U63351.00         2023  NEWSCHOOL, REASON LEFT SCHOOL (ROS ITEM)                                                           NEWSCHOOL_LEFT.02           
+U63352.00         2023  NEWSCHOOL, REASON LEFT SCHOOL (ROS ITEM)                                                           NEWSCHOOL_LEFT.03           
+U63368.00         2023  TRAINING, TRAINING PROGRAM 01 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.01         
+U63369.00         2023  TRAINING, TRAINING PROGRAM 02 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.02         
+U63370.00         2023  TRAINING, TRAINING PROGRAM 03 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.03         
+U63371.00         2023  TRAINING, TRAINING PROGRAM 04 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.04         
+U63372.00         2023  TRAINING, TRAINING PROGRAM 05 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.05         
+U63373.00         2023  TRAINING, TRAINING PROGRAM 06 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.06         
+U63374.00         2023  TRAINING, TRAINING PROGRAM 07 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.07         
+U63375.00         2023  TRAINING, TRAINING PROGRAM 08 CURRENT (ROS ITEM)                                                   TRAINING_CURFLAG.08         
+U63384.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 01 (ROS ITEM)                                              TRAINING_STARTDATE.01~M     
+U63384.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 01 (ROS ITEM)                                              TRAINING_STARTDATE.01~Y     
+U63385.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 02 (ROS ITEM)                                              TRAINING_STARTDATE.02~M     
+U63385.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 02 (ROS ITEM)                                              TRAINING_STARTDATE.02~Y     
+U63386.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 03 (ROS ITEM)                                              TRAINING_STARTDATE.03~M     
+U63386.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 03 (ROS ITEM)                                              TRAINING_STARTDATE.03~Y     
+U63387.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 04 (ROS ITEM)                                              TRAINING_STARTDATE.04~M     
+U63387.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 04 (ROS ITEM)                                              TRAINING_STARTDATE.04~Y     
+U63388.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 05 (ROS ITEM)                                              TRAINING_STARTDATE.05~M     
+U63388.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 05 (ROS ITEM)                                              TRAINING_STARTDATE.05~Y     
+U63389.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 06 (ROS ITEM)                                              TRAINING_STARTDATE.06~M     
+U63389.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 06 (ROS ITEM)                                              TRAINING_STARTDATE.06~Y     
+U63390.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 07 (ROS ITEM)                                              TRAINING_STARTDATE.07~M     
+U63390.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 07 (ROS ITEM)                                              TRAINING_STARTDATE.07~Y     
+U63391.01         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 08 (ROS ITEM)                                              TRAINING_STARTDATE.08~M     
+U63391.02         2023  TRAINING, STARTDATE OF TRAINING PROGRAM 08 (ROS ITEM)                                              TRAINING_STARTDATE.08~Y     
+U63392.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 01 (ROS ITEM)                                               TRAINING_STOPDATE.01~M      
+U63392.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 01 (ROS ITEM)                                               TRAINING_STOPDATE.01~Y      
+U63393.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 02 (ROS ITEM)                                               TRAINING_STOPDATE.02~M      
+U63393.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 02 (ROS ITEM)                                               TRAINING_STOPDATE.02~Y      
+U63394.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 03 (ROS ITEM)                                               TRAINING_STOPDATE.03~M      
+U63394.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 03 (ROS ITEM)                                               TRAINING_STOPDATE.03~Y      
+U63395.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 04 (ROS ITEM)                                               TRAINING_STOPDATE.04~M      
+U63395.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 04 (ROS ITEM)                                               TRAINING_STOPDATE.04~Y      
+U63396.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 05 (ROS ITEM)                                               TRAINING_STOPDATE.05~M      
+U63396.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 05 (ROS ITEM)                                               TRAINING_STOPDATE.05~Y      
+U63397.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 06 (ROS ITEM)                                               TRAINING_STOPDATE.06~M      
+U63397.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 06 (ROS ITEM)                                               TRAINING_STOPDATE.06~Y      
+U63398.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 07 (ROS ITEM)                                               TRAINING_STOPDATE.07~M      
+U63398.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 07 (ROS ITEM)                                               TRAINING_STOPDATE.07~Y      
+U63399.01         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 08 (ROS ITEM)                                               TRAINING_STOPDATE.08~M      
+U63399.02         2023  TRAINING, STOPDATE OF TRAINING PROGRAM 08 (ROS ITEM)                                               TRAINING_STOPDATE.08~Y      
+U63400.00         2023  TRAINING, UID OF TRAINING PROGRAM 01 (ROS ITEM)                                                    TRAINING_UID.01             
+U63401.00         2023  TRAINING, UID OF TRAINING PROGRAM 02 (ROS ITEM)                                                    TRAINING_UID.02             
+U63402.00         2023  TRAINING, UID OF TRAINING PROGRAM 03 (ROS ITEM)                                                    TRAINING_UID.03             
+U63403.00         2023  TRAINING, UID OF TRAINING PROGRAM 04 (ROS ITEM)                                                    TRAINING_UID.04             
+U63404.00         2023  TRAINING, UID OF TRAINING PROGRAM 05 (ROS ITEM)                                                    TRAINING_UID.05             
+U63405.00         2023  TRAINING, UID OF TRAINING PROGRAM 06 (ROS ITEM)                                                    TRAINING_UID.06             
+U63406.00         2023  TRAINING, UID OF TRAINING PROGRAM 07 (ROS ITEM)                                                    TRAINING_UID.07             
+U63407.00         2023  TRAINING, UID OF TRAINING PROGRAM 08 (ROS ITEM)                                                    TRAINING_UID.08             
+U63487.00         2023  COLLEGE 01 PUBLIC OR PRIVATE                                                                       CV_COLLEGE_TYPE.01          
+U63488.00         2023  COLLEGE 02 PUBLIC OR PRIVATE                                                                       CV_COLLEGE_TYPE.02          
+U63489.00         2023  COLLEGE 03 PUBLIC OR PRIVATE                                                                       CV_COLLEGE_TYPE.03          
+U63562.00         2023  RS CURRENT ENROLLMENT STATUS                                                                       CV_ENROLLSTAT               
+U63563.00         2023  RS HIGHEST GRADE COMPLETED                                                                         CV_HGC_EVER_EDT             
+U63564.00         2023  GROSS FAMILY INCOME                                                                                CV_INCOME_FAMILY            
+U63565.00         2023  RATIO OF HOUSEHOLD INCOME TO POVERTY LEVEL                                                         CV_HH_POV_RATIO             
+U63569.00         2023  HIGHEST DEGREE RECEIVED                                                                            CV_HIGHEST_DEGREE_EVER_EDT  
+U63570.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 01                                                             CV_HRLY_COMPENSATION.01     
+U63571.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 02                                                             CV_HRLY_COMPENSATION.02     
+U63572.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 03                                                             CV_HRLY_COMPENSATION.03     
+U63573.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 04                                                             CV_HRLY_COMPENSATION.04     
+U63574.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 05                                                             CV_HRLY_COMPENSATION.05     
+U63575.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 06                                                             CV_HRLY_COMPENSATION.06     
+U63576.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 07                                                             CV_HRLY_COMPENSATION.07     
+U63577.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 08                                                             CV_HRLY_COMPENSATION.08     
+U63578.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 09                                                             CV_HRLY_COMPENSATION.09     
+U63579.00         2023  WAGES - HOURLY COMPENSATION FOR JOB 10                                                             CV_HRLY_COMPENSATION.10     
+U63580.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 01                                                              CV_HRLY_PAY.01              
+U63581.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 02                                                              CV_HRLY_PAY.02              
+U63582.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 03                                                              CV_HRLY_PAY.03              
+U63583.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 04                                                              CV_HRLY_PAY.04              
+U63584.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 05                                                              CV_HRLY_PAY.05              
+U63585.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 06                                                              CV_HRLY_PAY.06              
+U63586.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 07                                                              CV_HRLY_PAY.07              
+U63587.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 08                                                              CV_HRLY_PAY.08              
+U63588.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 09                                                              CV_HRLY_PAY.09              
+U63589.00         2023  WAGES - HOURLY RATE OF PAY FOR JOB 10                                                              CV_HRLY_PAY.10              
+U63590.00         2023  HOURS WORKED PER WEEK AT JOB 01                                                                    CV_HRS_PER_WEEK.01          
+U63591.00         2023  HOURS WORKED PER WEEK AT JOB 02                                                                    CV_HRS_PER_WEEK.02          
+U63592.00         2023  HOURS WORKED PER WEEK AT JOB 03                                                                    CV_HRS_PER_WEEK.03          
+U63593.00         2023  HOURS WORKED PER WEEK AT JOB 04                                                                    CV_HRS_PER_WEEK.04          
+U63594.00         2023  HOURS WORKED PER WEEK AT JOB 05                                                                    CV_HRS_PER_WEEK.05          
+U63595.00         2023  HOURS WORKED PER WEEK AT JOB 06                                                                    CV_HRS_PER_WEEK.06          
+U63596.00         2023  HOURS WORKED PER WEEK AT JOB 07                                                                    CV_HRS_PER_WEEK.07          
+U63597.00         2023  HOURS WORKED PER WEEK AT JOB 08                                                                    CV_HRS_PER_WEEK.08          
+U63598.00         2023  HOURS WORKED PER WEEK AT JOB 09                                                                    CV_HRS_PER_WEEK.09          
+U63599.00         2023  HOURS WORKED PER WEEK AT JOB 10                                                                    CV_HRS_PER_WEEK.10          
+U63602.00         2023  JOB 01 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.01            
+U63603.00         2023  JOB 02 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.02            
+U63604.00         2023  JOB 03 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.03            
+U63605.00         2023  JOB 04 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.04            
+U63606.00         2023  JOB 05 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.05            
+U63607.00         2023  JOB 06 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.06            
+U63608.00         2023  JOB 07 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.07            
+U63609.00         2023  JOB 08 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.08            
+U63610.00         2023  JOB 09 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.09            
+U63611.00         2023  JOB 10 LAST 26 WEEKS OR LESS                                                                       CV_JOB_26_WKS.10            
+U63639.00         2023  # WEEKS R WAS SELF-EMPLOYED SINCE DLI                                                              CV_WKSWK_DLI_SE             
+U63640.00         2023  # WEEKS EVER WORKED AT JOB 01                                                                      CV_WKSWK_JOB_DLI.01         
+U63641.00         2023  # WEEKS EVER WORKED AT JOB 02                                                                      CV_WKSWK_JOB_DLI.02         
+U63642.00         2023  # WEEKS EVER WORKED AT JOB 03                                                                      CV_WKSWK_JOB_DLI.03         
+U63643.00         2023  # WEEKS EVER WORKED AT JOB 04                                                                      CV_WKSWK_JOB_DLI.04         
+U63644.00         2023  # WEEKS EVER WORKED AT JOB 05                                                                      CV_WKSWK_JOB_DLI.05         
+U63645.00         2023  # WEEKS EVER WORKED AT JOB 06                                                                      CV_WKSWK_JOB_DLI.06         
+U63646.00         2023  # WEEKS EVER WORKED AT JOB 07                                                                      CV_WKSWK_JOB_DLI.07         
+U63647.00         2023  # WEEKS EVER WORKED AT JOB 08                                                                      CV_WKSWK_JOB_DLI.08         
+U63648.00         2023  # WEEKS EVER WORKED AT JOB 09                                                                      CV_WKSWK_JOB_DLI.09         
+U63649.00         2023  # WEEKS EVER WORKED AT JOB 10                                                                      CV_WKSWK_JOB_DLI.10         
+U63650.00         2023  DATE OF INTERVIEW STATUS - EMPLOYED                                                                CV_DOI_EMPLOYED             
+U63651.00         2023  DATE OF INTERVIEW STATUS - HOURS WORKED                                                            CV_DOI_HOURS_WORKED         
+U63652.00         2023  DATE OF INTERVIEW STATUS - DISABLED                                                                CV_DOI_DISABLED             
+U64854.00         2023  WHAT IS CURRENT HIGHEST GRADE EVER ATTENDED?                                                       YSCH-2857                   
+U64859.00         2023  WHAT IS CURRENT HIGHEST GRADE EVER COMPLETED?                                                      YSCH-3112                   
+U65124.00         2023  TYPE DIPLOMA, DEGREE, IS/WAS R WORKING FOR IN COLLEGE 01 SINCE DLI?                                YSCH-27337.01               
+U65125.00         2023  TYPE DIPLOMA, DEGREE, IS/WAS R WORKING FOR IN COLLEGE 02 SINCE DLI?                                YSCH-27337.02               
+U65126.00         2023  TYPE DIPLOMA, DEGREE, IS/WAS R WORKING FOR IN COLLEGE 03 SINCE DLI?                                YSCH-27337.03               
+U65138.00         2023  DLI COLLEGE 01 ON QUARTERS, TRIMESTERS, OR SEMESTERS?                                              YSCH-17400.01               
+U65140.00         2023  GRADE SCALE USED AT DLI COLLEGE 01?                                                                YSCH-26317.01               
+U65144.00         2023  R TAKE REMEDIAL MATH COLL 01                                                                       YSCH-21100A.01              
+U65145.00         2023  R TAKE REMEDIAL MATH COLL 02                                                                       YSCH-21100A.02              
+U65146.00         2023  R TAKE REMEDIAL MATH COLL 03                                                                       YSCH-21100A.03              
+U65147.00         2023  R TAKE REMEDIAL ENGLISH COLL 01                                                                    YSCH-21200A.01              
+U65148.00         2023  R TAKE REMEDIAL ENGLISH COLL 02                                                                    YSCH-21200A.02              
+U65149.00         2023  R TAKE REMEDIAL ENGLISH COLL 03                                                                    YSCH-21200A.03              
+U65153.00         2023  SINCE DLI COLLEGE 01 ON QUARTERS, TRIMESTERS, OR SEMESTERS?                                        YSCH-26980.01               
+U65154.00         2023  SINCE DLI COLLEGE 02 ON QUARTERS, TRIMESTERS, OR SEMESTERS?                                        YSCH-26980.02               
+U65155.00         2023  SINCE DLI COLLEGE 03 ON QUARTERS, TRIMESTERS, OR SEMESTERS?                                        YSCH-26980.03               
+U65156.00         2023  GRADE SCALE USED AT SINCE DLI COLLEGE 01?                                                          YSCH-27082.01               
+U65157.00         2023  GRADE SCALE USED AT SINCE DLI COLLEGE 02?                                                          YSCH-27082.02               
+U65158.00         2023  GRADE SCALE USED AT SINCE DLI COLLEGE 03?                                                          YSCH-27082.03               
+U65175.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 01 SINCE DLI- MONTH                                        YSCH-20400.01.01~M          
+U65175.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 01 SINCE DLI- YEAR                                         YSCH-20400.01.01~Y          
+U65176.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 02 SINCE DLI- MONTH                                        YSCH-20400.01.02~M          
+U65176.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 02 SINCE DLI- YEAR                                         YSCH-20400.01.02~Y          
+U65177.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 03 SINCE DLI- MONTH                                        YSCH-20400.01.03~M          
+U65177.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 03 SINCE DLI- YEAR                                         YSCH-20400.01.03~Y          
+U65178.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 04 SINCE DLI- MONTH                                        YSCH-20400.01.04~M          
+U65178.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 04 SINCE DLI- YEAR                                         YSCH-20400.01.04~Y          
+U65179.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 05 SINCE DLI- MONTH                                        YSCH-20400.01.05~M          
+U65179.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 05 SINCE DLI- YEAR                                         YSCH-20400.01.05~Y          
+U65180.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 06 SINCE DLI- MONTH                                        YSCH-20400.01.06~M          
+U65180.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 06 SINCE DLI- YEAR                                         YSCH-20400.01.06~Y          
+U65181.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 07 SINCE DLI- MONTH                                        YSCH-20400.01.07~M          
+U65181.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 07 SINCE DLI- YEAR                                         YSCH-20400.01.07~Y          
+U65182.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 08 SINCE DLI- MONTH                                        YSCH-20400.01.08~M          
+U65182.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 01 TERM 08 SINCE DLI- YEAR                                         YSCH-20400.01.08~Y          
+U65183.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 01 SINCE DLI- MONTH                                        YSCH-20400.02.01~M          
+U65183.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 01 SINCE DLI- YEAR                                         YSCH-20400.02.01~Y          
+U65184.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 02 SINCE DLI- MONTH                                        YSCH-20400.02.02~M          
+U65184.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 02 SINCE DLI- YEAR                                         YSCH-20400.02.02~Y          
+U65185.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 03 SINCE DLI- MONTH                                        YSCH-20400.02.03~M          
+U65185.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 03 SINCE DLI- YEAR                                         YSCH-20400.02.03~Y          
+U65186.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 04 SINCE DLI- MONTH                                        YSCH-20400.02.04~M          
+U65186.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 04 SINCE DLI- YEAR                                         YSCH-20400.02.04~Y          
+U65187.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 05 SINCE DLI- MONTH                                        YSCH-20400.02.05~M          
+U65187.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 05 SINCE DLI- YEAR                                         YSCH-20400.02.05~Y          
+U65188.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 06 SINCE DLI- MONTH                                        YSCH-20400.02.06~M          
+U65188.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 06 SINCE DLI- YEAR                                         YSCH-20400.02.06~Y          
+U65189.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 07 SINCE DLI- MONTH                                        YSCH-20400.02.07~M          
+U65189.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 02 TERM 07 SINCE DLI- YEAR                                         YSCH-20400.02.07~Y          
+U65190.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 03 TERM 01 SINCE DLI- MONTH                                        YSCH-20400.03.01~M          
+U65190.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 03 TERM 01 SINCE DLI- YEAR                                         YSCH-20400.03.01~Y          
+U65191.00         2023  MONTH/YEAR ENROLLED FOR COLLEGE 03 TERM 02 SINCE DLI- MONTH                                        YSCH-20400.03.02~M          
+U65191.01         2023  MONTH/YEAR ENROLLED FOR COLLEGE 03 TERM 02 SINCE DLI- YEAR                                         YSCH-20400.03.02~Y          
+U65192.00         2023  # CREDITS EARNED COLL 01 TERM 01                                                                   YSCH-20600.01.01            
+U65193.00         2023  # CREDITS EARNED COLL 01 TERM 02                                                                   YSCH-20600.01.02            
+U65194.00         2023  # CREDITS EARNED COLL 01 TERM 03                                                                   YSCH-20600.01.03            
+U65195.00         2023  # CREDITS EARNED COLL 01 TERM 04                                                                   YSCH-20600.01.04            
+U65196.00         2023  # CREDITS EARNED COLL 01 TERM 05                                                                   YSCH-20600.01.05            
+U65197.00         2023  # CREDITS EARNED COLL 01 TERM 06                                                                   YSCH-20600.01.06            
+U65198.00         2023  # CREDITS EARNED COLL 01 TERM 07                                                                   YSCH-20600.01.07            
+U65199.00         2023  # CREDITS EARNED COLL 01 TERM 08                                                                   YSCH-20600.01.08            
+U65200.00         2023  # CREDITS EARNED COLL 02 TERM 01                                                                   YSCH-20600.02.01            
+U65201.00         2023  # CREDITS EARNED COLL 02 TERM 02                                                                   YSCH-20600.02.02            
+U65202.00         2023  # CREDITS EARNED COLL 02 TERM 03                                                                   YSCH-20600.02.03            
+U65203.00         2023  # CREDITS EARNED COLL 02 TERM 04                                                                   YSCH-20600.02.04            
+U65204.00         2023  # CREDITS EARNED COLL 02 TERM 05                                                                   YSCH-20600.02.05            
+U65205.00         2023  # CREDITS EARNED COLL 02 TERM 06                                                                   YSCH-20600.02.06            
+U65206.00         2023  # CREDITS EARNED COLL 02 TERM 07                                                                   YSCH-20600.02.07            
+U65207.00         2023  # CREDITS EARNED COLL 03 TERM 01                                                                   YSCH-20600.03.01            
+U65208.00         2023  # CREDITS EARNED COLL 03 TERM 02                                                                   YSCH-20600.03.02            
+U65209.00         2023  ENTER CREDITS EARNED COLL 01 TERM 01 SINCE DLI                                                     YSCH-20700.01.01            
+U65210.00         2023  ENTER CREDITS EARNED COLL 01 TERM 02 SINCE DLI                                                     YSCH-20700.01.02            
+U65211.00         2023  ENTER CREDITS EARNED COLL 01 TERM 03 SINCE DLI                                                     YSCH-20700.01.03            
+U65212.00         2023  ENTER CREDITS EARNED COLL 01 TERM 04 SINCE DLI                                                     YSCH-20700.01.04            
+U65213.00         2023  ENTER CREDITS EARNED COLL 01 TERM 05 SINCE DLI                                                     YSCH-20700.01.05            
+U65214.00         2023  ENTER CREDITS EARNED COLL 01 TERM 06 SINCE DLI                                                     YSCH-20700.01.06            
+U65215.00         2023  ENTER CREDITS EARNED COLL 01 TERM 07 SINCE DLI                                                     YSCH-20700.01.07            
+U65216.00         2023  ENTER CREDITS EARNED COLL 01 TERM 08 SINCE DLI                                                     YSCH-20700.01.08            
+U65217.00         2023  ENTER CREDITS EARNED COLL 02 TERM 01 SINCE DLI                                                     YSCH-20700.02.01            
+U65218.00         2023  ENTER CREDITS EARNED COLL 02 TERM 02 SINCE DLI                                                     YSCH-20700.02.02            
+U65219.00         2023  ENTER CREDITS EARNED COLL 02 TERM 03 SINCE DLI                                                     YSCH-20700.02.03            
+U65220.00         2023  ENTER CREDITS EARNED COLL 02 TERM 04 SINCE DLI                                                     YSCH-20700.02.04            
+U65221.00         2023  ENTER CREDITS EARNED COLL 02 TERM 05 SINCE DLI                                                     YSCH-20700.02.05            
+U65222.00         2023  ENTER CREDITS EARNED COLL 02 TERM 06 SINCE DLI                                                     YSCH-20700.02.06            
+U65223.00         2023  ENTER CREDITS EARNED COLL 02 TERM 07 SINCE DLI                                                     YSCH-20700.02.07            
+U65224.00         2023  ENTER CREDITS EARNED COLL 03 TERM 01 SINCE DLI                                                     YSCH-20700.03.01            
+U65225.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 01 SINCE DLI                                             YSCH-21800.01.01            
+U65226.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 02 SINCE DLI                                             YSCH-21800.01.02            
+U65227.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 03 SINCE DLI                                             YSCH-21800.01.03            
+U65228.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 04 SINCE DLI                                             YSCH-21800.01.04            
+U65229.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 05 SINCE DLI                                             YSCH-21800.01.05            
+U65230.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 06 SINCE DLI                                             YSCH-21800.01.06            
+U65231.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 07 SINCE DLI                                             YSCH-21800.01.07            
+U65232.00         2023  FULLTIME OR PARTTIME STUDENT COLL 01 TERM 08 SINCE DLI                                             YSCH-21800.01.08            
+U65233.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 01 SINCE DLI                                             YSCH-21800.02.01            
+U65234.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 02 SINCE DLI                                             YSCH-21800.02.02            
+U65235.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 03 SINCE DLI                                             YSCH-21800.02.03            
+U65236.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 04 SINCE DLI                                             YSCH-21800.02.04            
+U65237.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 05 SINCE DLI                                             YSCH-21800.02.05            
+U65238.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 06 SINCE DLI                                             YSCH-21800.02.06            
+U65239.00         2023  FULLTIME OR PARTTIME STUDENT COLL 02 TERM 07 SINCE DLI                                             YSCH-21800.02.07            
+U65240.00         2023  FULLTIME OR PARTTIME STUDENT COLL 03 TERM 01 SINCE DLI                                             YSCH-21800.03.01            
+U65241.00         2023  FULLTIME OR PARTTIME STUDENT COLL 03 TERM 02 SINCE DLI                                             YSCH-21800.03.02            
+U65242.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 01                               YSCH-21900.01.01            
+U65243.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 02                               YSCH-21900.01.02            
+U65244.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 03                               YSCH-21900.01.03            
+U65245.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 04                               YSCH-21900.01.04            
+U65246.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 05                               YSCH-21900.01.05            
+U65247.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 06                               YSCH-21900.01.06            
+U65248.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 07                               YSCH-21900.01.07            
+U65249.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 01 TERM 08                               YSCH-21900.01.08            
+U65250.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 02 TERM 01                               YSCH-21900.02.01            
+U65251.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 02 TERM 03                               YSCH-21900.02.03            
+U65252.00         2023  WHAT IS TUITION FOR SAME CREDITS WITHOUT ROOM/BOARD? COLL 02 TERM 07                               YSCH-21900.02.07            
+U65270.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 02                                   YSCH-22005.01.02            
+U65271.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 03                                   YSCH-22005.01.03            
+U65272.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 04                                   YSCH-22005.01.04            
+U65273.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 05                                   YSCH-22005.01.05            
+U65274.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 06                                   YSCH-22005.01.06            
+U65275.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 07                                   YSCH-22005.01.07            
+U65276.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 01 SINCE LAST TERM? TERM 08                                   YSCH-22005.01.08            
+U65277.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 02                                   YSCH-22005.02.02            
+U65278.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 03                                   YSCH-22005.02.03            
+U65279.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 04                                   YSCH-22005.02.04            
+U65280.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 05                                   YSCH-22005.02.05            
+U65281.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 06                                   YSCH-22005.02.06            
+U65282.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 02 SINCE LAST TERM? TERM 07                                   YSCH-22005.02.07            
+U65283.00         2023  ANY CHANGE IN HOW R FINANCED COLLEGE 03 SINCE LAST TERM? TERM 02                                   YSCH-22005.03.02            
+U65284.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 01                            YSCH-22006.01.01            
+U65285.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 02                            YSCH-22006.01.02            
+U65286.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 03                            YSCH-22006.01.03            
+U65287.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 04                            YSCH-22006.01.04            
+U65288.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 05                            YSCH-22006.01.05            
+U65289.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 01 TERM 06                            YSCH-22006.01.06            
+U65290.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 02 TERM 01                            YSCH-22006.02.01            
+U65291.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 02 TERM 02                            YSCH-22006.02.02            
+U65292.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 02 TERM 03                            YSCH-22006.02.03            
+U65293.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 02 TERM 04                            YSCH-22006.02.04            
+U65294.00         2023  R RECEIVE FINANCIAL AID FROM FAMILY OR FRIENDS WHILE AT COLL 03 TERM 01                            YSCH-22006.03.01            
+U65299.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: GRANTS                                  YSCH-25100.01.01~000001     
+U65299.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: LOANS                                   YSCH-25100.01.01~000002     
+U65299.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: WORK STUDY                              YSCH-25100.01.01~000003     
+U65299.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: EMPLOYER ASSISTANCE                     YSCH-25100.01.01~000004     
+U65299.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: OTHER ASSISTANCE                        YSCH-25100.01.01~000005     
+U65299.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 01: NONE                                    YSCH-25100.01.01~000000     
+U65300.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: GRANTS                                  YSCH-25100.01.02~000001     
+U65300.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: LOANS                                   YSCH-25100.01.02~000002     
+U65300.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: WORK STUDY                              YSCH-25100.01.02~000003     
+U65300.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: EMPLOYER ASSISTANCE                     YSCH-25100.01.02~000004     
+U65300.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: OTHER ASSISTANCE                        YSCH-25100.01.02~000005     
+U65300.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 02: NONE                                    YSCH-25100.01.02~000000     
+U65301.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: GRANTS                                  YSCH-25100.01.03~000001     
+U65301.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: LOANS                                   YSCH-25100.01.03~000002     
+U65301.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: WORK STUDY                              YSCH-25100.01.03~000003     
+U65301.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: EMPLOYER ASSISTANCE                     YSCH-25100.01.03~000004     
+U65301.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: OTHER ASSISTANCE                        YSCH-25100.01.03~000005     
+U65301.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 03: NONE                                    YSCH-25100.01.03~000000     
+U65302.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: GRANTS                                  YSCH-25100.01.04~000001     
+U65302.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: LOANS                                   YSCH-25100.01.04~000002     
+U65302.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: WORK STUDY                              YSCH-25100.01.04~000003     
+U65302.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: EMPLOYER ASSISTANCE                     YSCH-25100.01.04~000004     
+U65302.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: OTHER ASSISTANCE                        YSCH-25100.01.04~000005     
+U65302.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 04: NONE                                    YSCH-25100.01.04~000000     
+U65303.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: GRANTS                                  YSCH-25100.01.05~000001     
+U65303.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: LOANS                                   YSCH-25100.01.05~000002     
+U65303.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: WORK STUDY                              YSCH-25100.01.05~000003     
+U65303.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: EMPLOYER ASSISTANCE                     YSCH-25100.01.05~000004     
+U65303.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: OTHER ASSISTANCE                        YSCH-25100.01.05~000005     
+U65303.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 05: NONE                                    YSCH-25100.01.05~000000     
+U65304.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: GRANTS                                  YSCH-25100.01.06~000001     
+U65304.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: LOANS                                   YSCH-25100.01.06~000002     
+U65304.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: WORK STUDY                              YSCH-25100.01.06~000003     
+U65304.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: EMPLOYER ASSISTANCE                     YSCH-25100.01.06~000004     
+U65304.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: OTHER ASSISTANCE                        YSCH-25100.01.06~000005     
+U65304.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 01 TERM 06: NONE                                    YSCH-25100.01.06~000000     
+U65305.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: GRANTS                                  YSCH-25100.02.01~000001     
+U65305.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: LOANS                                   YSCH-25100.02.01~000002     
+U65305.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: WORK STUDY                              YSCH-25100.02.01~000003     
+U65305.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: EMPLOYER ASSISTANCE                     YSCH-25100.02.01~000004     
+U65305.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: OTHER ASSISTANCE                        YSCH-25100.02.01~000005     
+U65305.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 01: NONE                                    YSCH-25100.02.01~000000     
+U65306.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: GRANTS                                  YSCH-25100.02.02~000001     
+U65306.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: LOANS                                   YSCH-25100.02.02~000002     
+U65306.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: WORK STUDY                              YSCH-25100.02.02~000003     
+U65306.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: EMPLOYER ASSISTANCE                     YSCH-25100.02.02~000004     
+U65306.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: OTHER ASSISTANCE                        YSCH-25100.02.02~000005     
+U65306.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 02: NONE                                    YSCH-25100.02.02~000000     
+U65307.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: GRANTS                                  YSCH-25100.02.03~000001     
+U65307.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: LOANS                                   YSCH-25100.02.03~000002     
+U65307.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: WORK STUDY                              YSCH-25100.02.03~000003     
+U65307.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: EMPLOYER ASSISTANCE                     YSCH-25100.02.03~000004     
+U65307.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: OTHER ASSISTANCE                        YSCH-25100.02.03~000005     
+U65307.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 03: NONE                                    YSCH-25100.02.03~000000     
+U65308.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: GRANTS                                  YSCH-25100.02.04~000001     
+U65308.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: LOANS                                   YSCH-25100.02.04~000002     
+U65308.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: WORK STUDY                              YSCH-25100.02.04~000003     
+U65308.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: EMPLOYER ASSISTANCE                     YSCH-25100.02.04~000004     
+U65308.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: OTHER ASSISTANCE                        YSCH-25100.02.04~000005     
+U65308.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 02 TERM 04: NONE                                    YSCH-25100.02.04~000000     
+U65309.00         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: GRANTS                                  YSCH-25100.03.01~000001     
+U65309.01         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: LOANS                                   YSCH-25100.03.01~000002     
+U65309.02         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: WORK STUDY                              YSCH-25100.03.01~000003     
+U65309.03         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: EMPLOYER ASSISTANCE                     YSCH-25100.03.01~000004     
+U65309.04         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: OTHER ASSISTANCE                        YSCH-25100.03.01~000005     
+U65309.05         2023  TYPE FINANCIAL AID R RECEIVED WHILE AT COLLEGE 03 TERM 01: NONE                                    YSCH-25100.03.01~000000     
+U65357.00         2023  WHAT WAS MAJOR FIELD OF STUDY COLL                                                                 YSCH-21300-COD.01           
+U65358.00         2023  WHAT WAS MAJOR FIELD OF STUDY COLL                                                                 YSCH-21300-COD.02           
+U65359.00         2023  WHAT WAS MAJOR FIELD OF STUDY COLL                                                                 YSCH-21300-COD.03           
+U65365.00         2023  WHAT WAS SECOND MAJOR FIELD OF STUDY COLL 01                                                       YSCH-21400-COD.01           
+U65366.00         2023  WHAT WAS SECOND MAJOR FIELD OF STUDY COLL 02                                                       YSCH-21400-COD.02           
+U65382.00         2023  WHAT DIPLOMA, DEGREE HAS R RECEIVED FROM COLLEGE 01?                                               YSCH-23450.01               
+U65383.00         2023  WHAT DIPLOMA, DEGREE HAS R RECEIVED FROM COLLEGE 02?                                               YSCH-23450.02               
+U65384.00         2023  WHAT DIPLOMA, DEGREE HAS R RECEIVED FROM COLLEGE 03?                                               YSCH-23450.03               
+U65402.00         2023  FULL TUITION AND FEES FOR COURSELOAD COLL 01                                                       YSCH-7150.01                
+U65403.00         2023  FULL TUITION AND FEES FOR COURSELOAD COLL 02                                                       YSCH-7150.02                
+U65404.00         2023  FULL TUITION AND FEES FOR COURSELOAD COLL 03                                                       YSCH-7150.03                
+U65405.00         2023  PERCENT OF TUITION PAID THROUGH LOANS COLL 01                                                      YSCH-7200.01                
+U65406.00         2023  PERCENT OF TUITION PAID THROUGH LOANS COLL 02                                                      YSCH-7200.02                
+U65407.00         2023  PERCENT OF TUITION PAID THROUGH LOANS COLL 03                                                      YSCH-7200.03                
+U65408.00         2023  PERCENT OF TUITION PAID THROUGH FSHIPS/GRANTS/SSHIPS/TU REDUC COLL 01                              YSCH-7250.01                
+U65409.00         2023  PERCENT OF TUITION PAID THROUGH FSHIPS/GRANTS/SSHIPS/TU REDUC COLL 02                              YSCH-7250.02                
+U65410.00         2023  PERCENT OF TUITION PAID THROUGH FSHIPS/GRANTS/SSHIPS/TU REDUC COLL 03                              YSCH-7250.03                
+U67211.00         2023  AMOUNT OF WORK SITE CHOICE EMP 01                                                                  YEMP-WRKLOCD-4.01           
+U67212.00         2023  KEEP JOB FROM LONG DISTANCE? EMP 01                                                                YEMP-WRKLOCD-5.01           
+U67221.00         2023  JOB TASKS: SHORT AND REPETITIVE? EMP01                                                             YEMP-PDIIAD.01~000001       
+U67221.01         2023  JOB TASKS: PHYSICAL? EMP01                                                                         YEMP-PDIIAD.01~000002       
+U67221.02         2023  JOB TASKS: INVOLVE SUPERVISING OR MANAGING OTHER WORKERS ? EMP01                                   YEMP-PDIIAD.01~000003       
+U67222.00         2023  JOB TASKS: FREQUENCY OF PROBLEM SOLVING EMP01                                                      YEMP-PDIIBD.01              
+U67223.00         2023  JOB TASKS: FREQUENCY USING MATH IN PROBLEM SOLVING EMP01                                           YEMP-PDIICD.01              
+U67224.00         2023  JOB TASKS: LONGEST DOCUMENT READ EMP01                                                             YEMP-PDIIDD.01              
+U67225.00         2023  JOB TASKS: FREQUENCY OF PERSONAL CONTACT WITH OTHER PEOPLE EMP 01                                  YEMP-PDIIED.01              
+U67237.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP01                                        YEMP-NCA1D.01               
+U67238.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP02                                        YEMP-NCA1D.02               
+U67239.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP03                                        YEMP-NCA1D.03               
+U67240.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP04                                        YEMP-NCA1D.04               
+U67241.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP05                                        YEMP-NCA1D.05               
+U67242.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP06                                        YEMP-NCA1D.06               
+U67243.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP07                                        YEMP-NCA1D.07               
+U67244.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP09                                        YEMP-NCA1D.09               
+U67245.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP01                                     YEMP-NDA1D.01               
+U67246.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP02                                     YEMP-NDA1D.02               
+U67247.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP03                                     YEMP-NDA1D.03               
+U67248.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP04                                     YEMP-NDA1D.04               
+U67249.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP05                                     YEMP-NDA1D.05               
+U67250.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP06                                     YEMP-NDA1D.06               
+U67251.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP07                                     YEMP-NDA1D.07               
+U67252.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP09                                     YEMP-NDA1D.09               
+U67877.00         2023  AMOUNT OF WORK SITE CHOICE EMP 01                                                                  YEMP-WRKLOCA-4.01           
+U67878.00         2023  KEEP JOB FROM LONG DISTANCE? EMP 01                                                                YEMP-WRKLOCA-5.01           
+U67888.00         2023  JOB TASKS: SHORT AND REPETITIVE? EMP01                                                             YEMP-PDIIAA.01~000001       
+U67888.01         2023  JOB TASKS: PHYSICAL? EMP01                                                                         YEMP-PDIIAA.01~000002       
+U67888.02         2023  JOB TASKS: INVOLVE SUPERVISING OR MANAGING OTHER WORKERS ? EMP01                                   YEMP-PDIIAA.01~000003       
+U67889.00         2023  JOB TASKS: FREQUENCY OF PROBLEM SOLVING EMP01                                                      YEMP-PDIIBA.01              
+U67890.00         2023  JOB TASKS: FREQUENCY USING MATH IN PROBLEM SOLVING EMP01                                           YEMP-PDIICDA.01             
+U67891.00         2023  JOB TASKS: LONGEST DOCUMENT READ EMP01                                                             YEMP-PDIIDA.01              
+U67892.00         2023  JOB TASKS: FREQUENCY OF PERSONAL CONTACT WITH OTHER PEOPLE EMP 01                                  YEMP-PDIIEA.01              
+U67912.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP01                                        YEMP-NCA1A.01               
+U67913.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP02                                        YEMP-NCA1A.02               
+U67914.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP03                                        YEMP-NCA1A.03               
+U67915.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP04                                        YEMP-NCA1A.04               
+U67916.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP05                                        YEMP-NCA1A.05               
+U67917.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP06                                        YEMP-NCA1A.06               
+U67918.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP07                                        YEMP-NCA1A.07               
+U67919.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP08                                        YEMP-NCA1A.08               
+U67920.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP01                                     YEMP-NDA1A.01               
+U67921.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP02                                     YEMP-NDA1A.02               
+U67922.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP03                                     YEMP-NDA1A.03               
+U67923.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP04                                     YEMP-NDA1A.04               
+U67924.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP05                                     YEMP-NDA1A.05               
+U67925.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP06                                     YEMP-NDA1A.06               
+U67926.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP07                                     YEMP-NDA1A.07               
+U67927.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP08                                     YEMP-NDA1A.08               
+U68066.00         2023  AMOUNT OF WORK SITE CHOICE EMP 01                                                                  YEMP-WRKLOCB-4.01           
+U68067.00         2023  KEEP JOB FROM LONG DISTANCE? EMP 01                                                                YEMP-WRKLOCB-5.01           
+U68077.00         2023  JOB TASKS: SHORT AND REPETITIVE? EMP01                                                             YEMP-PDIIAB.01~000001       
+U68077.01         2023  JOB TASKS: PHYSICAL? EMP01                                                                         YEMP-PDIIAB.01~000002       
+U68077.02         2023  JOB TASKS: INVOLVE SUPERVISING OR MANAGING OTHER WORKERS ? EMP01                                   YEMP-PDIIAB.01~000003       
+U68078.00         2023  JOB TASKS: FREQUENCY OF PROBLEM SOLVING EMP01                                                      YEMP-PDIIBB.01              
+U68079.00         2023  JOB TASKS: FREQUENCY USING MATH IN PROBLEM SOLVING EMP01                                           YEMP-PDIICB.01              
+U68080.00         2023  JOB TASKS: LONGEST DOCUMENT READ EMP01                                                             YEMP-PDIIDB.01              
+U68081.00         2023  JOB TASKS: FREQUENCY OF PERSONAL CONTACT WITH OTHER PEOPLE EMP 01                                  YEMP-PDIIEB.01              
+U68094.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP01                                        YEMP-NCA1B.01               
+U68095.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP02                                        YEMP-NCA1B.02               
+U68096.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP03                                        YEMP-NCA1B.03               
+U68097.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP04                                        YEMP-NCA1B.04               
+U68098.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP05                                        YEMP-NCA1B.05               
+U68099.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP06                                        YEMP-NCA1B.06               
+U68100.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP07                                        YEMP-NCA1B.07               
+U68101.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP08                                        YEMP-NCA1B.08               
+U68102.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP09                                        YEMP-NCA1B.09               
+U68103.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP01                                     YEMP-NDA1B.01               
+U68104.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP02                                     YEMP-NDA1B.02               
+U68105.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP03                                     YEMP-NDA1B.03               
+U68106.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP04                                     YEMP-NDA1B.04               
+U68107.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP05                                     YEMP-NDA1B.05               
+U68108.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP06                                     YEMP-NDA1B.06               
+U68109.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP07                                     YEMP-NDA1B.07               
+U68110.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP08                                     YEMP-NDA1B.08               
+U68111.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP09                                     YEMP-NDA1B.09               
+U68310.00         2023  AMOUNT OF WORK SITE CHOICE EMP 01                                                                  YEMP-WRKLOCC-4.01           
+U68311.00         2023  KEEP JOB FROM LONG DISTANCE? EMP 01                                                                YEMP-WRKLOCC-5.01           
+U68320.00         2023  JOB TASKS: SHORT AND REPETITIVE? EMP01                                                             YEMP-PDIIAC.01~000001       
+U68320.01         2023  JOB TASKS: PHYSICAL? EMP01                                                                         YEMP-PDIIAC.01~000002       
+U68320.02         2023  JOB TASKS: INVOLVE SUPERVISING OR MANAGING OTHER WORKERS ? EMP01                                   YEMP-PDIIAC.01~000003       
+U68321.00         2023  JOB TASKS: FREQUENCY OF PROBLEM SOLVING EMP01                                                      YEMP-PDIIBC.01              
+U68322.00         2023  JOB TASKS: FREQUENCY USING MATH IN PROBLEM SOLVING EMP01                                           YEMP-PDIICC.01              
+U68323.00         2023  JOB TASKS: LONGEST DOCUMENT READ EMP01                                                             YEMP-PDIIDC.01              
+U68324.00         2023  JOB TASKS: FREQUENCY OF PERSONAL CONTACT WITH OTHER PEOPLE EMP 01                                  YEMP-PDIIEC.01              
+U68336.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP01                                        YEMP-NCA1C.01               
+U68337.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP02                                        YEMP-NCA1C.02               
+U68338.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP03                                        YEMP-NCA1C.03               
+U68339.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP04                                        YEMP-NCA1C.04               
+U68340.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP05                                        YEMP-NCA1C.05               
+U68341.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP06                                        YEMP-NCA1C.06               
+U68342.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP07                                        YEMP-NCA1C.07               
+U68343.00         2023  DID R SIGN NON-COMPETE AGREEMENT PRIOR TO TAKING JOB? EMP10                                        YEMP-NCA1C.10               
+U68344.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP01                                     YEMP-NDA1C.01               
+U68345.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP02                                     YEMP-NDA1C.02               
+U68346.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP03                                     YEMP-NDA1C.03               
+U68347.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP04                                     YEMP-NDA1C.04               
+U68348.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP05                                     YEMP-NDA1C.05               
+U68349.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP06                                     YEMP-NDA1C.06               
+U68350.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP07                                     YEMP-NDA1C.07               
+U68351.00         2023  DID R SIGN NON-DISCLOSURE AGREEMENT PRIOR TO TAKING JOB? EMP10                                     YEMP-NDA1C.10               
+U69026.00         2023  RS WORK SCHEDULE EMP 01                                                                            YEMP-81300.01               
+U69027.00         2023  RS WORK SCHEDULE EMP 02                                                                            YEMP-81300.02               
+U69028.00         2023  RS WORK SCHEDULE EMP 03                                                                            YEMP-81300.03               
+U69029.00         2023  RS WORK SCHEDULE EMP 04                                                                            YEMP-81300.04               
+U69030.00         2023  RS WORK SCHEDULE EMP 05                                                                            YEMP-81300.05               
+U69031.00         2023  RS WORK SCHEDULE EMP 06                                                                            YEMP-81300.06               
+U69032.00         2023  RS WORK SCHEDULE EMP 07                                                                            YEMP-81300.07               
+U69033.00         2023  RS WORK SCHEDULE EMP 08                                                                            YEMP-81300.08               
+U69034.00         2023  RS WORK SCHEDULE EMP 09                                                                            YEMP-81300.09               
+U69035.00         2023  RS WORK SCHEDULE EMP 10                                                                            YEMP-81300.10               
+U69036.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 01                                    YEMP-100300.01~000007       
+U69036.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 01                                    YEMP-100300.01~000001       
+U69036.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 01                     YEMP-100300.01~000005       
+U69036.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 01           YEMP-100300.01~000011       
+U69036.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 01    YEMP-100300.01~000012       
+U69036.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 01             YEMP-100300.01~000013       
+U69036.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 01         YEMP-100300.01~000014       
+U69036.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 01  YEMP-100300.01~000015       
+U69036.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 01           YEMP-100300.01~000016       
+U69036.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 01                                      YEMP-100300.01~000006       
+U69036.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 01                                YEMP-100300.01~000008       
+U69036.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 01                                      YEMP-100300.01~000010       
+U69037.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 02                                    YEMP-100300.02~000007       
+U69037.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 02                                    YEMP-100300.02~000001       
+U69037.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 02                     YEMP-100300.02~000005       
+U69037.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 02           YEMP-100300.02~000011       
+U69037.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 02    YEMP-100300.02~000012       
+U69037.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 02             YEMP-100300.02~000013       
+U69037.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 02         YEMP-100300.02~000014       
+U69037.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 02  YEMP-100300.02~000015       
+U69037.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 02           YEMP-100300.02~000016       
+U69037.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 02                                      YEMP-100300.02~000006       
+U69037.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 02                                YEMP-100300.02~000008       
+U69037.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 02                                      YEMP-100300.02~000010       
+U69038.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 03                                    YEMP-100300.03~000007       
+U69038.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 03                                    YEMP-100300.03~000001       
+U69038.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 03                     YEMP-100300.03~000005       
+U69038.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 03           YEMP-100300.03~000011       
+U69038.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 03    YEMP-100300.03~000012       
+U69038.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 03             YEMP-100300.03~000013       
+U69038.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 03         YEMP-100300.03~000014       
+U69038.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 03  YEMP-100300.03~000015       
+U69038.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 03           YEMP-100300.03~000016       
+U69038.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 03                                      YEMP-100300.03~000006       
+U69038.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 03                                YEMP-100300.03~000008       
+U69038.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 03                                      YEMP-100300.03~000010       
+U69039.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 04                                    YEMP-100300.04~000007       
+U69039.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 04                                    YEMP-100300.04~000001       
+U69039.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 04                     YEMP-100300.04~000005       
+U69039.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 04           YEMP-100300.04~000011       
+U69039.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 04    YEMP-100300.04~000012       
+U69039.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 04             YEMP-100300.04~000013       
+U69039.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 04         YEMP-100300.04~000014       
+U69039.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 04  YEMP-100300.04~000015       
+U69039.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 04           YEMP-100300.04~000016       
+U69039.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 04                                      YEMP-100300.04~000006       
+U69039.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 04                                YEMP-100300.04~000008       
+U69039.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 04                                      YEMP-100300.04~000010       
+U69040.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 05                                    YEMP-100300.05~000007       
+U69040.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 05                                    YEMP-100300.05~000001       
+U69040.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 05                     YEMP-100300.05~000005       
+U69040.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 05           YEMP-100300.05~000011       
+U69040.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 05    YEMP-100300.05~000012       
+U69040.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 05             YEMP-100300.05~000013       
+U69040.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 05         YEMP-100300.05~000014       
+U69040.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 05  YEMP-100300.05~000015       
+U69040.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 05           YEMP-100300.05~000016       
+U69040.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 05                                      YEMP-100300.05~000006       
+U69040.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 05                                YEMP-100300.05~000008       
+U69040.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 05                                      YEMP-100300.05~000010       
+U69041.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 06                                    YEMP-100300.06~000007       
+U69041.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 06                                    YEMP-100300.06~000001       
+U69041.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 06                     YEMP-100300.06~000005       
+U69041.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 06           YEMP-100300.06~000011       
+U69041.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 06    YEMP-100300.06~000012       
+U69041.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 06             YEMP-100300.06~000013       
+U69041.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 06         YEMP-100300.06~000014       
+U69041.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 06  YEMP-100300.06~000015       
+U69041.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 06           YEMP-100300.06~000016       
+U69041.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 06                                      YEMP-100300.06~000006       
+U69041.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 06                                YEMP-100300.06~000008       
+U69041.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 06                                      YEMP-100300.06~000010       
+U69042.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 07                                    YEMP-100300.07~000007       
+U69042.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 07                                    YEMP-100300.07~000001       
+U69042.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 07                     YEMP-100300.07~000005       
+U69042.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 07           YEMP-100300.07~000011       
+U69042.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 07    YEMP-100300.07~000012       
+U69042.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 07             YEMP-100300.07~000013       
+U69042.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 07         YEMP-100300.07~000014       
+U69042.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 07  YEMP-100300.07~000015       
+U69042.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 07           YEMP-100300.07~000016       
+U69042.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 07                                      YEMP-100300.07~000006       
+U69042.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 07                                YEMP-100300.07~000008       
+U69042.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 07                                      YEMP-100300.07~000010       
+U69043.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 08                                    YEMP-100300.08~000007       
+U69043.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 08                                    YEMP-100300.08~000001       
+U69043.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 08                     YEMP-100300.08~000005       
+U69043.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 08           YEMP-100300.08~000011       
+U69043.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 08    YEMP-100300.08~000012       
+U69043.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 08             YEMP-100300.08~000013       
+U69043.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 08         YEMP-100300.08~000014       
+U69043.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 08  YEMP-100300.08~000015       
+U69043.08         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR VACATION OR PERSONAL TIME EMP 08           YEMP-100300.08~000016       
+U69043.09         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: RETIREMENT PLAN EMP 08                                      YEMP-100300.08~000006       
+U69043.10         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: TUITION REIMBURSEMENT EMP 08                                YEMP-100300.08~000008       
+U69043.11         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: STOCK OWNERSHIP EMP 08                                      YEMP-100300.08~000010       
+U69044.00         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: FLEXIBLE SCHEDULE EMP 09                                    YEMP-100300.09~000007       
+U69044.01         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: MEDICAL INSURANCE EMP 09                                    YEMP-100300.09~000001       
+U69044.02         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID MATERNITY/PATERNITY LEAVE EMP 09                     YEMP-100300.09~000005       
+U69044.03         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 09           YEMP-100300.09~000011       
+U69044.04         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 09    YEMP-100300.09~000012       
+U69044.05         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: PAID LEAVE FOR VACATION OR PERSONAL TIME EMP 09             YEMP-100300.09~000013       
+U69044.06         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR OWN ILLNESS OR MEDICAL CARE EMP 09         YEMP-100300.09~000014       
+U69044.07         2023  EMPLOYER MAKE BENEFITS AVAILABLE TO R: UNPAID LEAVE FOR FAM MEMBER ILLNESS OR MEDICAL CARE EMP 09  YEMP-100300.09~000015       
+U69276.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY EMP 01                                          YEMP-101300B.01~000001      
+U69276.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY EMP 01                                   YEMP-101300B.01~000002      
+U69276.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY EMP 01                                    YEMP-101300B.01~000003      
+U69276.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES EMP 01                                       YEMP-101300B.01~000004      
+U69276.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER EMP 01                     YEMP-101300B.01~000005      
+U69276.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS EMP 01                          YEMP-101300B.01~000006      
+U69276.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS EMP 01                             YEMP-101300B.01~000007      
+U69276.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS EMP 01                                               YEMP-101300B.01~000008      
+U69276.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS EMP 01                                                 YEMP-101300B.01~000009      
+U69276.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS EMP 01                                                        YEMP-101300B.01~000010      
+U69276.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES EMP 01                             YEMP-101300B.01~000011      
+U69276.11         2023  JOB SEARCH ACTIVITIES: NOTHING EMP 01                                                              YEMP-101300B.01~000012      
+U69276.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS EMP 01                                                YEMP-101300B.01~000013      
+U69277.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY EMP 02                                          YEMP-101300B.02~000001      
+U69277.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY EMP 02                                   YEMP-101300B.02~000002      
+U69277.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY EMP 02                                    YEMP-101300B.02~000003      
+U69277.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES EMP 02                                       YEMP-101300B.02~000004      
+U69277.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER EMP 02                     YEMP-101300B.02~000005      
+U69277.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS EMP 02                          YEMP-101300B.02~000006      
+U69277.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS EMP 02                             YEMP-101300B.02~000007      
+U69277.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS EMP 02                                               YEMP-101300B.02~000008      
+U69277.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS EMP 02                                                 YEMP-101300B.02~000009      
+U69277.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS EMP 02                                                        YEMP-101300B.02~000010      
+U69277.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES EMP 02                             YEMP-101300B.02~000011      
+U69277.11         2023  JOB SEARCH ACTIVITIES: NOTHING EMP 02                                                              YEMP-101300B.02~000012      
+U69277.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS EMP 02                                                YEMP-101300B.02~000013      
+U69278.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY EMP 03                                          YEMP-101300B.03~000001      
+U69278.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY EMP 03                                   YEMP-101300B.03~000002      
+U69278.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY EMP 03                                    YEMP-101300B.03~000003      
+U69278.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES EMP 03                                       YEMP-101300B.03~000004      
+U69278.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER EMP 03                     YEMP-101300B.03~000005      
+U69278.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS EMP 03                          YEMP-101300B.03~000006      
+U69278.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS EMP 03                             YEMP-101300B.03~000007      
+U69278.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS EMP 03                                               YEMP-101300B.03~000008      
+U69278.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS EMP 03                                                 YEMP-101300B.03~000009      
+U69278.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS EMP 03                                                        YEMP-101300B.03~000010      
+U69278.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES EMP 03                             YEMP-101300B.03~000011      
+U69278.11         2023  JOB SEARCH ACTIVITIES: NOTHING EMP 03                                                              YEMP-101300B.03~000012      
+U69278.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS EMP 03                                                YEMP-101300B.03~000013      
+U69279.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY EMP 04                                          YEMP-101300B.04~000001      
+U69279.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY EMP 04                                   YEMP-101300B.04~000002      
+U69279.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY EMP 04                                    YEMP-101300B.04~000003      
+U69279.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES EMP 04                                       YEMP-101300B.04~000004      
+U69279.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER EMP 04                     YEMP-101300B.04~000005      
+U69279.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS EMP 04                          YEMP-101300B.04~000006      
+U69279.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS EMP 04                             YEMP-101300B.04~000007      
+U69279.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS EMP 04                                               YEMP-101300B.04~000008      
+U69279.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS EMP 04                                                 YEMP-101300B.04~000009      
+U69279.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS EMP 04                                                        YEMP-101300B.04~000010      
+U69279.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES EMP 04                             YEMP-101300B.04~000011      
+U69279.11         2023  JOB SEARCH ACTIVITIES: NOTHING EMP 04                                                              YEMP-101300B.04~000012      
+U69279.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS EMP 04                                                YEMP-101300B.04~000013      
+U69591.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 01                                     YEMP-105400.01.01           
+U69592.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 01                                     YEMP-105400.01.02           
+U69593.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 01                                     YEMP-105400.01.03           
+U69594.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 01                                     YEMP-105400.01.04           
+U69595.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 01                                     YEMP-105400.01.05           
+U69596.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 02                                     YEMP-105400.02.01           
+U69597.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 03                                     YEMP-105400.03.01           
+U69598.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 03                                     YEMP-105400.03.02           
+U69599.00         2023  # OF WEEKS LOOKING FOR WORK/ON LAYOFF IN WITHIN-JOB GAP EMP 04                                     YEMP-105400.04.01           
+U69600.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 01                                                        YEMP-105500.01.01           
+U69601.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 01                                                        YEMP-105500.01.02           
+U69602.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 01                                                        YEMP-105500.01.03           
+U69603.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 02                                                        YEMP-105500.02.01           
+U69604.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 03                                                        YEMP-105500.03.01           
+U69605.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 03                                                        YEMP-105500.03.02           
+U69606.00         2023  # WITHIN-JOB GAP WEEKS LOOK FOR WORK EMP 04                                                        YEMP-105500.04.01           
+U69614.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 01                                           YEMP-105800.01.01           
+U69615.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 02                                           YEMP-105800.01.02           
+U69616.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 03                                           YEMP-105800.01.03           
+U69617.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 04                                           YEMP-105800.01.04           
+U69618.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 05                                           YEMP-105800.01.05           
+U69619.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 06                                           YEMP-105800.01.06           
+U69620.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 07                                           YEMP-105800.01.07           
+U69621.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 08                                           YEMP-105800.01.08           
+U69622.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 09                                           YEMP-105800.01.09           
+U69623.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 01 PRD 10                                           YEMP-105800.01.10           
+U69624.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 01                                           YEMP-105800.02.01           
+U69625.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 02                                           YEMP-105800.02.02           
+U69626.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 03                                           YEMP-105800.02.03           
+U69627.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 04                                           YEMP-105800.02.04           
+U69628.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 05                                           YEMP-105800.02.05           
+U69629.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 06                                           YEMP-105800.02.06           
+U69630.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 07                                           YEMP-105800.02.07           
+U69631.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 08                                           YEMP-105800.02.08           
+U69632.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 09                                           YEMP-105800.02.09           
+U69633.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 02 PRD 10                                           YEMP-105800.02.10           
+U69634.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 03 PRD 01                                           YEMP-105800.03.01           
+U69635.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 03 PRD 02                                           YEMP-105800.03.02           
+U69636.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 03 PRD 03                                           YEMP-105800.03.03           
+U69637.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 04 PRD 01                                           YEMP-105800.04.01           
+U69638.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 04 PRD 02                                           YEMP-105800.04.02           
+U69639.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 04 PRD 03                                           YEMP-105800.04.03           
+U69640.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 05 PRD 01                                           YEMP-105800.05.01           
+U69641.00         2023  REASON NOT LOOKING FOR WORK WITHIN JOB GAP EMP 06 PRD 01                                           YEMP-105800.06.01           
+U69776.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 01                         YEMP-105938.01.01           
+U69777.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 02                         YEMP-105938.01.02           
+U69778.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 03                         YEMP-105938.01.03           
+U69779.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 04                         YEMP-105938.01.04           
+U69780.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 05                         YEMP-105938.01.05           
+U69781.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 06                         YEMP-105938.01.06           
+U69782.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 07                         YEMP-105938.01.07           
+U69783.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 08                         YEMP-105938.01.08           
+U69784.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 01 GAP RSN 09                         YEMP-105938.01.09           
+U69785.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 02 GAP RSN 01                         YEMP-105938.02.01           
+U69786.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 02 GAP RSN 02                         YEMP-105938.02.02           
+U69787.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 02 GAP RSN 03                         YEMP-105938.02.03           
+U69788.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 02 GAP RSN 04                         YEMP-105938.02.04           
+U69789.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 02 GAP RSN 05                         YEMP-105938.02.05           
+U69790.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 03 GAP RSN 01                         YEMP-105938.03.01           
+U69791.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 03 GAP RSN 02                         YEMP-105938.03.02           
+U69792.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 03 GAP RSN 03                         YEMP-105938.03.03           
+U69793.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 03 GAP RSN 04                         YEMP-105938.03.04           
+U69794.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 04 GAP RSN 01                         YEMP-105938.04.01           
+U69795.00         2023  WEEKS LOOKING FOR WORK (SELF-EMPLOYED) (WITHIN-JOB GAPS) EMP 05 GAP RSN 01                         YEMP-105938.05.01           
+U69801.00         2023  # OF WEEKS R LOOK FOR WRK SELF-EMPLOYED (WITHIN-JOB GAPS) EMP 01 GAP RSN 01                        YEMP-105950.01.01           
+U69802.00         2023  # OF WEEKS R LOOK FOR WRK SELF-EMPLOYED (WITHIN-JOB GAPS) EMP 01 GAP RSN 02                        YEMP-105950.01.02           
+U69803.00         2023  # OF WEEKS R LOOK FOR WRK SELF-EMPLOYED (WITHIN-JOB GAPS) EMP 01 GAP RSN 03                        YEMP-105950.01.03           
+U69804.00         2023  # OF WEEKS R LOOK FOR WRK SELF-EMPLOYED (WITHIN-JOB GAPS) EMP 02 GAP RSN 01                        YEMP-105950.02.01           
+U69805.00         2023  # OF WEEKS R LOOK FOR WRK SELF-EMPLOYED (WITHIN-JOB GAPS) EMP 02 GAP RSN 02                        YEMP-105950.02.02           
+U69841.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 01                                  YEMP-106200.01              
+U69842.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 02                                  YEMP-106200.02              
+U69843.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 03                                  YEMP-106200.03              
+U69844.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 04                                  YEMP-106200.04              
+U69845.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 05                                  YEMP-106200.05              
+U69846.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 06                                  YEMP-106200.06              
+U69847.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 07                                  YEMP-106200.07              
+U69848.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 08                                  YEMP-106200.08              
+U69849.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 09                                  YEMP-106200.09              
+U69850.00         2023  ANY PERIODS OF PAID LEAVE DUE TO PREGNANCY/BIRTH OF CHILD? EMP 10                                  YEMP-106200.10              
+U69863.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 01 PRD 02                                                YEMP-106700.01.02           
+U69864.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 01 PRD 03                                                YEMP-106700.01.03           
+U69865.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 01 PRD 04                                                YEMP-106700.01.04           
+U69866.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 02 PRD 02                                                YEMP-106700.02.02           
+U69867.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 02 PRD 03                                                YEMP-106700.02.03           
+U69868.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 03 PRD 02                                                YEMP-106700.03.02           
+U69869.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 03 PRD 03                                                YEMP-106700.03.03           
+U69870.00         2023  OTHER PERIOD OF PAID PREGNANCY LEAVE? EMP 04 PRD 02                                                YEMP-106700.04.02           
+U69871.01         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 01                                      YEMP-106800.01.01~M         
+U69871.02         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 01                                      YEMP-106800.01.01~Y         
+U69872.01         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 01                                      YEMP-106800.02.01~M         
+U69872.02         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 01                                      YEMP-106800.02.01~Y         
+U69873.01         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 01                                      YEMP-106800.03.01~M         
+U69873.02         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 01                                      YEMP-106800.03.01~Y         
+U69874.01         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 04 PRD 01                                      YEMP-106800.04.01~M         
+U69874.02         2023  ENTER START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 04 PRD 01                                      YEMP-106800.04.01~Y         
+U69875.01         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 02                                 YEMP-107100.01.02~M         
+U69875.02         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 02                                 YEMP-107100.01.02~Y         
+U69876.01         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 03                                 YEMP-107100.01.03~M         
+U69876.02         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 03                                 YEMP-107100.01.03~Y         
+U69877.01         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 02                                 YEMP-107100.02.02~M         
+U69877.02         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 02                                 YEMP-107100.02.02~Y         
+U69878.01         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 02                                 YEMP-107100.03.02~M         
+U69878.02         2023  ENTER NEXT START MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 02                                 YEMP-107100.03.02~Y         
+U69879.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 01                                        YEMP-107200.01.01~M         
+U69879.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 01                                        YEMP-107200.01.01~Y         
+U69880.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 02                                        YEMP-107200.01.02~M         
+U69880.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 02                                        YEMP-107200.01.02~Y         
+U69881.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 03                                        YEMP-107200.01.03~M         
+U69881.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 01 PRD 03                                        YEMP-107200.01.03~Y         
+U69882.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 01                                        YEMP-107200.02.01~M         
+U69882.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 01                                        YEMP-107200.02.01~Y         
+U69883.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 02                                        YEMP-107200.02.02~M         
+U69883.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 02 PRD 02                                        YEMP-107200.02.02~Y         
+U69884.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 01                                        YEMP-107200.03.01~M         
+U69884.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 01                                        YEMP-107200.03.01~Y         
+U69885.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 02                                        YEMP-107200.03.02~M         
+U69885.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 03 PRD 02                                        YEMP-107200.03.02~Y         
+U69886.01         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 04 PRD 01                                        YEMP-107200.04.01~M         
+U69886.02         2023  ENTER END MONTH/DAY/YEAR PAID PREGNANCY LEAVE EMP 04 PRD 01                                        YEMP-107200.04.01~Y         
+U69888.00         2023  R SEARCH FOR JOBS IN LAST 3 MONTHS?                                                                YEMP-107600A                
+U69889.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY (CUR LTERM JOB)                                 YEMP-107600B~000001         
+U69889.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY(CUR LTERM JOB)                           YEMP-107600B~000002         
+U69889.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY(CUR LTERM JOB)                            YEMP-107600B~000003         
+U69889.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES (CUR LTERM JOB)                              YEMP-107600B~000004         
+U69889.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER (CUR LTERM JOB)            YEMP-107600B~000005         
+U69889.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS (CUR LTERM JOB)                 YEMP-107600B~000006         
+U69889.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS (CUR LTERM JOB)                    YEMP-107600B~000007         
+U69889.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS (CUR LTERM JOB)                                      YEMP-107600B~000008         
+U69889.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS (CUR LTERM JOB)                                        YEMP-107600B~000009         
+U69889.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS (CUR LTERM JOB)                                               YEMP-107600B~000010         
+U69889.10         2023  JOB SEARCH ACT - LOOKED AT ADS                                                                     YEMP-107600B~000011         
+U69889.11         2023  JOB SEARCH ACT - ATTD JOB TRN METHDS                                                               YEMP-107600B~000012         
+U69889.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS (CUR LTERM JOB)                                       YEMP-107600B~000013         
+U69893.00         2023  R TRY TO START DIFFERENT/OWN BUSINESS WHILE WORKING?                                               YEMP-107600E                
+U69903.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 01                                                           YEMP-119200.01              
+U69904.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 02                                                           YEMP-119200.02              
+U69905.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 03                                                           YEMP-119200.03              
+U69906.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 04                                                           YEMP-119200.04              
+U69907.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 05                                                           YEMP-119200.05              
+U69908.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 06                                                           YEMP-119200.06              
+U69909.00         2023  # WKS R LOOK FOR WRK/ON LAYOFF BJ GAP 07                                                           YEMP-119200.07              
+U69910.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 01                                                         YEMP-119300.01              
+U69911.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 02                                                         YEMP-119300.02              
+U69912.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 03                                                         YEMP-119300.03              
+U69913.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 04                                                         YEMP-119300.04              
+U69914.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 05                                                         YEMP-119300.05              
+U69915.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 06                                                         YEMP-119300.06              
+U69916.00         2023  # WEEKS ACTUALLY LOOKING FOR WORK BJGAP 07                                                         YEMP-119300.07              
+U69917.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 01                                        YEMP-119400.01~000001       
+U69917.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 01                                 YEMP-119400.01~000002       
+U69917.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 01                                  YEMP-119400.01~000003       
+U69917.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 01                                     YEMP-119400.01~000004       
+U69917.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 01                   YEMP-119400.01~000005       
+U69917.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 01                        YEMP-119400.01~000006       
+U69917.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 01                           YEMP-119400.01~000007       
+U69917.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 01                                             YEMP-119400.01~000008       
+U69917.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 01                                              YEMP-119400.01~000009       
+U69917.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 01                                                      YEMP-119400.01~000010       
+U69917.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 01                           YEMP-119400.01~000011       
+U69917.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 01                                                            YEMP-119400.01~000012       
+U69917.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 01                                              YEMP-119400.01~000013       
+U69918.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 02                                        YEMP-119400.02~000001       
+U69918.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 02                                 YEMP-119400.02~000002       
+U69918.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 02                                  YEMP-119400.02~000003       
+U69918.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 02                                     YEMP-119400.02~000004       
+U69918.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 02                   YEMP-119400.02~000005       
+U69918.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 02                        YEMP-119400.02~000006       
+U69918.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 02                           YEMP-119400.02~000007       
+U69918.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 02                                             YEMP-119400.02~000008       
+U69918.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 02                                              YEMP-119400.02~000009       
+U69918.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 02                                                      YEMP-119400.02~000010       
+U69918.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 02                           YEMP-119400.02~000011       
+U69918.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 02                                                            YEMP-119400.02~000012       
+U69918.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 02                                              YEMP-119400.02~000013       
+U69919.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 03                                        YEMP-119400.03~000001       
+U69919.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 03                                 YEMP-119400.03~000002       
+U69919.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 03                                  YEMP-119400.03~000003       
+U69919.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 03                                     YEMP-119400.03~000004       
+U69919.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 03                   YEMP-119400.03~000005       
+U69919.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 03                        YEMP-119400.03~000006       
+U69919.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 03                           YEMP-119400.03~000007       
+U69919.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 03                                             YEMP-119400.03~000008       
+U69919.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 03                                              YEMP-119400.03~000009       
+U69919.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 03                                                      YEMP-119400.03~000010       
+U69919.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 03                           YEMP-119400.03~000011       
+U69919.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 03                                                            YEMP-119400.03~000012       
+U69919.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 03                                              YEMP-119400.03~000013       
+U69920.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 04                                        YEMP-119400.04~000001       
+U69920.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 04                                 YEMP-119400.04~000002       
+U69920.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 04                                  YEMP-119400.04~000003       
+U69920.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 04                                     YEMP-119400.04~000004       
+U69920.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 04                   YEMP-119400.04~000005       
+U69920.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 04                        YEMP-119400.04~000006       
+U69920.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 04                           YEMP-119400.04~000007       
+U69920.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 04                                             YEMP-119400.04~000008       
+U69920.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 04                                              YEMP-119400.04~000009       
+U69920.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 04                                                      YEMP-119400.04~000010       
+U69920.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 04                           YEMP-119400.04~000011       
+U69920.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 04                                                            YEMP-119400.04~000012       
+U69920.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 04                                              YEMP-119400.04~000013       
+U69921.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 05                                        YEMP-119400.05~000001       
+U69921.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 05                                 YEMP-119400.05~000002       
+U69921.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 05                                  YEMP-119400.05~000003       
+U69921.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 05                                     YEMP-119400.05~000004       
+U69921.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 05                   YEMP-119400.05~000005       
+U69921.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 05                        YEMP-119400.05~000006       
+U69921.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 05                           YEMP-119400.05~000007       
+U69921.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 05                                             YEMP-119400.05~000008       
+U69921.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 05                                              YEMP-119400.05~000009       
+U69921.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 05                                                      YEMP-119400.05~000010       
+U69921.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 05                           YEMP-119400.05~000011       
+U69921.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 05                                                            YEMP-119400.05~000012       
+U69921.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 05                                              YEMP-119400.05~000013       
+U69922.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 06                                        YEMP-119400.06~000001       
+U69922.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 06                                 YEMP-119400.06~000002       
+U69922.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 06                                  YEMP-119400.06~000003       
+U69922.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 06                                     YEMP-119400.06~000004       
+U69922.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 06                   YEMP-119400.06~000005       
+U69922.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 06                        YEMP-119400.06~000006       
+U69922.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 06                           YEMP-119400.06~000007       
+U69922.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 06                                             YEMP-119400.06~000008       
+U69922.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 06                                              YEMP-119400.06~000009       
+U69922.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 06                                                      YEMP-119400.06~000010       
+U69922.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 06                           YEMP-119400.06~000011       
+U69922.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 06                                                            YEMP-119400.06~000012       
+U69922.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 06                                              YEMP-119400.06~000013       
+U69923.00         2023  JOB SEARCH ACTIVITIES: CONTACTED EMPLOYER DIRECTLY BJGAP 07                                        YEMP-119400.07~000001       
+U69923.01         2023  JOB SEARCH ACTIVITIES: CONTACTED PUBLIC EMPLOYMENT AGENCY BJGAP 07                                 YEMP-119400.07~000002       
+U69923.02         2023  JOB SEARCH ACTIVITIES: CONTACTED PRIVATE EMPLOYER AGENCY BJGAP 07                                  YEMP-119400.07~000003       
+U69923.03         2023  JOB SEARCH ACTIVITIES: CONTACTED FRIENDS OR RELATIVES BJGAP 07                                     YEMP-119400.07~000004       
+U69923.04         2023  JOB SEARCH ACTIVITIES: CONTACTED SCHOOL OR UNIVERSITY EMPLOYMENT CENTER BJGAP 07                   YEMP-119400.07~000005       
+U69923.05         2023  JOB SEARCH ACTIVITIES: SENT OUT RESUMES OR FILLED OUT APPLICATIONS BJGAP 07                        YEMP-119400.07~000006       
+U69923.06         2023  JOB SEARCH ACTIVITIES: CHECKED UNIONS OR PROFESSIONAL REGISTERS BJGAP 07                           YEMP-119400.07~000007       
+U69923.07         2023  JOB SEARCH ACTIVITIES: PLACED OR ANSWERED ADS BJGAP 07                                             YEMP-119400.07~000008       
+U69923.08         2023  JOB SEARCH ACTIVITIES: OTHER ACTIVE METHODS  BJGAP 07                                              YEMP-119400.07~000009       
+U69923.09         2023  JOB SEARCH ACTIVITIES: LOOKED AT ADS BJGAP 07                                                      YEMP-119400.07~000010       
+U69923.10         2023  JOB SEARCH ACTIVITIES: ATTENDED JOB TRAINING METHODS OR COURSES BJGAP 07                           YEMP-119400.07~000011       
+U69923.11         2023  JOB SEARCH ACTIVITIES: NOTHING BJGAP 07                                                            YEMP-119400.07~000012       
+U69923.12         2023  JOB SEARCH ACTIVITIES: OTHER PASSIVE METHODS BJGAP 07                                              YEMP-119400.07~000013       
+U69968.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 01                                                   YEMP-SRCB-LOC1.01           
+U69969.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 02                                                   YEMP-SRCB-LOC1.02           
+U69970.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 03                                                   YEMP-SRCB-LOC1.03           
+U69971.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 04                                                   YEMP-SRCB-LOC1.04           
+U69972.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 05                                                   YEMP-SRCB-LOC1.05           
+U69973.00         2023  JOB SEARCH: WORK EXCLUSIVELY FROM HOME? BJGAP 07                                                   YEMP-SRCB-LOC1.07           
+U69974.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 01                                                   YEMP-SRCB-LOC2.01           
+U69975.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 02                                                   YEMP-SRCB-LOC2.02           
+U69976.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 03                                                   YEMP-SRCB-LOC2.03           
+U69977.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 04                                                   YEMP-SRCB-LOC2.04           
+U69978.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 05                                                   YEMP-SRCB-LOC2.05           
+U69979.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM HOME? BJGAP 07                                                   YEMP-SRCB-LOC2.07           
+U69980.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 01                                               YEMP-SRCB-LOC3.01           
+U69981.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 02                                               YEMP-SRCB-LOC3.02           
+U69982.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 03                                               YEMP-SRCB-LOC3.03           
+U69983.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 04                                               YEMP-SRCB-LOC3.04           
+U69984.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 05                                               YEMP-SRCB-LOC3.05           
+U69985.00         2023  JOB SEARCH: ACCEPT MUST-WORK FROM JOB SITE? BJGAP 07                                               YEMP-SRCB-LOC3.07           
+U70023.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 01                                                      YEMP-119650.01              
+U70024.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 02                                                      YEMP-119650.02              
+U70025.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 03                                                      YEMP-119650.03              
+U70026.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 04                                                      YEMP-119650.04              
+U70027.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 05                                                      YEMP-119650.05              
+U70028.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 06                                                      YEMP-119650.06              
+U70029.00         2023  REASON R NOT LOOK FOR WORK, VERBATIM BJGAP 07                                                      YEMP-119650.07              
+U71502.00         2023  R RECEIVE INCOME FROM JOB IN PAST YEAR?                                                            YINC-1400                   
+U71503.00         2023  R RECEIVE INCOME? (REFUSE)                                                                         YINC-1600                   
+U71504.00         2023  TOTAL INCOME FROM WAGES AND SALARY IN PAST YEAR                                                    YINC-1700                   
+U71505.00         2023  ESTIMATED INCOME FROM WAGES AND SALARY IN PAST YEAR                                                YINC-1800                   
+U71513.00         2023  SPOUSE RECEIVE ANY INCOME FROM A JOB IN PAST YEAR?                                                 YINC-2400                   
+U71517.00         2023  SPOUSES TOTAL INCOME FROM WAGES AND SALARY PAST YEAR                                               YINC-2600                   
+U71518.00         2023  ESTIMATED SPOUSES TOTAL INCOME FROM WAGES AND SALARY PAST YEAR                                     YINC-2700                   
+U71538.00         2023  R/SP RECEIVE INCOME FROM GOVERNMENT PROGRAMS?                                                      YINC-7601                   
+U71541.00         2023  R/SP RECEIVE INCOME FROM OTHER SOURCES?                                                            YINC-7602                   
+U71544.00         2023  R/SP FILE TAX RETURN IN 2022?                                                                      YINC-8001                   
+U71545.00         2023  R/SP 2022 TAX RETURN FILING STATUS                                                                 YINC-8002                   
+U71546.00         2023  WHAT METHOD DID R USE TO PREPARE R&#39;S 2022 TAX RETURN?                                              YINC-8003                   
+U71572.00         2023  R OWN ALL OR PART OR RENT RESIDENCE?                                                               YHOU-CH1                    
+U73651.02         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 07 (ROS ITEM)                                      YEMP_STARTDATE.07~Y         
+U73652.01         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 08 (ROS ITEM)                                      YEMP_STARTDATE.08~M         
+U73652.02         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 08 (ROS ITEM)                                      YEMP_STARTDATE.08~Y         
+U73653.01         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 09 (ROS ITEM)                                      YEMP_STARTDATE.09~M         
+U73653.02         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 09 (ROS ITEM)                                      YEMP_STARTDATE.09~Y         
+U73654.01         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 10 (ROS ITEM)                                      YEMP_STARTDATE.10~M         
+U73654.02         2023  YEMP, MONTH/DAY/YEAR START WORKING FOR EMPLOYER 10 (ROS ITEM)                                      YEMP_STARTDATE.10~Y         
+U73655.00         2023  YEMP, EMPLOYER 01 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.01                 
+U73656.00         2023  YEMP, EMPLOYER 02 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.02                 
+U73657.00         2023  YEMP, EMPLOYER 03 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.03                 
+U73658.00         2023  YEMP, EMPLOYER 04 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.04                 
+U73659.00         2023  YEMP, EMPLOYER 05 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.05                 
+U73660.00         2023  YEMP, EMPLOYER 06 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.06                 
+U73661.00         2023  YEMP, EMPLOYER 07 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.07                 
+U73662.00         2023  YEMP, EMPLOYER 08 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.08                 
+U73663.00         2023  YEMP, EMPLOYER 09 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.09                 
+U73664.00         2023  YEMP, EMPLOYER 10 UNIQUE ID (ROS ITEM)                                                             YEMP_UID.10                 
+U73665.00         2023  YEMP, EMPLOYER 01 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.01              
+U73666.00         2023  YEMP, EMPLOYER 02 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.02              
+U73667.00         2023  YEMP, EMPLOYER 03 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.03              
+U73668.00         2023  YEMP, EMPLOYER 04 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.04              
+U73669.00         2023  YEMP, EMPLOYER 05 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.05              
+U73670.00         2023  YEMP, EMPLOYER 06 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.06              
+U73671.00         2023  YEMP, EMPLOYER 07 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.07              
+U73672.00         2023  YEMP, EMPLOYER 08 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.08              
+U73673.00         2023  YEMP, EMPLOYER 09 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.09              
+U73674.00         2023  YEMP, EMPLOYER 10 IS AN INTERNSHIP (ROS ITEM)                                                      YEMP_INTERN.10              
+U73705.00         2023  YEMP, IS EMPLOYER 01 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.01             
+U73706.00         2023  YEMP, IS EMPLOYER 02 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.02             
+U73707.00         2023  YEMP, IS EMPLOYER 03 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.03             
+U73708.00         2023  YEMP, IS EMPLOYER 04 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.04             
+U73709.00         2023  YEMP, IS EMPLOYER 05 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.05             
+U73710.00         2023  YEMP, IS EMPLOYER 06 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.06             
+U73711.00         2023  YEMP, IS EMPLOYER 07 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.07             
+U73712.00         2023  YEMP, IS EMPLOYER 08 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.08             
+U73713.00         2023  YEMP, IS EMPLOYER 09 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.09             
+U73714.00         2023  YEMP, IS EMPLOYER 10 A MILITARY EMPLOYER (ROS ITEM)                                                YEMP_MILFLAG.10             
+U73719.00         2023  YEMP, EMPLOYER 01 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.01             
+U73720.00         2023  YEMP, EMPLOYER 02 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.02             
+U73721.00         2023  YEMP, EMPLOYER 03 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.03             
+U73722.00         2023  YEMP, EMPLOYER 04 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.04             
+U73723.00         2023  YEMP, EMPLOYER 05 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.05             
+U73724.00         2023  YEMP, EMPLOYER 06 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.06             
+U73725.00         2023  YEMP, EMPLOYER 07 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.07             
+U73726.00         2023  YEMP, EMPLOYER 08 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.08             
+U73727.00         2023  YEMP, EMPLOYER 09 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.09             
+U73728.00         2023  YEMP, EMPLOYER 10 MILITARY CODE (ROS ITEM)                                                         YEMP_MILCODE.10             
+U73738.00         2023  YEMP, IS EMPLOYER 01 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.01             
+U73739.00         2023  YEMP, IS EMPLOYER 02 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.02             
+U73740.00         2023  YEMP, IS EMPLOYER 03 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.03             
+U73741.00         2023  YEMP, IS EMPLOYER 04 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.04             
+U73742.00         2023  YEMP, IS EMPLOYER 05 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.05             
+U73743.00         2023  YEMP, IS EMPLOYER 06 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.06             
+U73744.00         2023  YEMP, IS EMPLOYER 07 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.07             
+U73745.00         2023  YEMP, IS EMPLOYER 08 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.08             
+U73746.00         2023  YEMP, IS EMPLOYER 09 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.09             
+U73747.00         2023  YEMP, IS EMPLOYER 10 A SELF-EMPLOYED JOB? (ROS ITEM)                                               YEMP_SELFEMP.10             
+U73748.00         2023  YEMP, ASSIGNMT JOB 01 (ROS ITEM)                                                                   YEMP_ASSIGNMT.01            
+U73749.00         2023  YEMP, ASSIGNMT JOB 02 (ROS ITEM)                                                                   YEMP_ASSIGNMT.02            
+U73750.00         2023  YEMP, ASSIGNMT JOB 03 (ROS ITEM)                                                                   YEMP_ASSIGNMT.03            
+U73751.00         2023  YEMP, ASSIGNMT JOB 04 (ROS ITEM)                                                                   YEMP_ASSIGNMT.04            
+U73752.00         2023  YEMP, ASSIGNMT JOB 05 (ROS ITEM)                                                                   YEMP_ASSIGNMT.05            
+U73753.00         2023  YEMP, ASSIGNMT JOB 06 (ROS ITEM)                                                                   YEMP_ASSIGNMT.06            
+U73754.00         2023  YEMP, ASSIGNMT JOB 07 (ROS ITEM)                                                                   YEMP_ASSIGNMT.07            
+U73755.00         2023  YEMP, ASSIGNMT JOB 08 (ROS ITEM)                                                                   YEMP_ASSIGNMT.08            
+U73756.00         2023  YEMP, ASSIGNMT JOB 09 (ROS ITEM)                                                                   YEMP_ASSIGNMT.09            
+U73757.00         2023  YEMP, ASSIGNMT JOB 10 (ROS ITEM)                                                                   YEMP_ASSIGNMT.10            
+U75654.00         2023  NEWSCHOOL, WHICH SURVEY ROUND NEW SCHOOL 01 REPORTED IN (ROS ITEM)                                 NEWSCHOOL_INTERVIEW.01      
+U75655.00         2023  NEWSCHOOL, WHICH SURVEY ROUND NEW SCHOOL 02 REPORTED IN (ROS ITEM)                                 NEWSCHOOL_INTERVIEW.02      
+U75656.00         2023  NEWSCHOOL, WHICH SURVEY ROUND NEW SCHOOL 03 REPORTED IN (ROS ITEM)                                 NEWSCHOOL_INTERVIEW.03      
+U75657.00         2023  NEWSCHOOL, SCHOOL CODE 01 ELEMENTARY MIDDLE HIGH COLLEGE (ROS ITEM)                                NEWSCHOOL_SCHCODE.01        
+U75658.00         2023  NEWSCHOOL, SCHOOL CODE 02 ELEMENTARY MIDDLE HIGH COLLEGE (ROS ITEM)                                NEWSCHOOL_SCHCODE.02        
+U75659.00         2023  NEWSCHOOL, SCHOOL CODE 03 ELEMENTARY MIDDLE HIGH COLLEGE (ROS ITEM)                                NEWSCHOOL_SCHCODE.03        
+U75663.00         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START1.01~M       
+U75663.01         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START1.01~Y       
+U75664.00         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 02 (ROS ITEM)                               NEWSCHOOL_START1.02~M       
+U75664.01         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 02 (ROS ITEM)                               NEWSCHOOL_START1.02~Y       
+U75665.00         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 03 (ROS ITEM)                               NEWSCHOOL_START1.03~M       
+U75665.01         2023  NEWSCHOOL, MONTH/YEAR R START 1ST ENROLLMENT IN SCHOOL 03 (ROS ITEM)                               NEWSCHOOL_START1.03~Y       
+U75666.00         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP1.01~M        
+U75666.01         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP1.01~Y        
+U75667.00         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 02 (ROS ITEM)                                 NEWSCHOOL_STOP1.02~M        
+U75667.01         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 02 (ROS ITEM)                                 NEWSCHOOL_STOP1.02~Y        
+U75668.00         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 03 (ROS ITEM)                                 NEWSCHOOL_STOP1.03~M        
+U75668.01         2023  NEWSCHOOL, MONTH/YEAR R END 1ST ENROLLMENT IN SCHOOL 03 (ROS ITEM)                                 NEWSCHOOL_STOP1.03~Y        
+U75669.00         2023  NEWSCHOOL, MONTH/YEAR R START 2ND ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START2.01~M       
+U75669.01         2023  NEWSCHOOL, MONTH/YEAR R START 2ND ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START2.01~Y       
+U75670.00         2023  NEWSCHOOL, MONTH/YEAR R START 2ND ENROLLMENT IN SCHOOL 02 (ROS ITEM)                               NEWSCHOOL_START2.02~M       
+U75670.01         2023  NEWSCHOOL, MONTH/YEAR R START 2ND ENROLLMENT IN SCHOOL 02 (ROS ITEM)                               NEWSCHOOL_START2.02~Y       
+U75671.00         2023  NEWSCHOOL, MONTH/YEAR R END 2ND ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP2.01~M        
+U75671.01         2023  NEWSCHOOL, MONTH/YEAR R END 2ND ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP2.01~Y        
+U75672.00         2023  NEWSCHOOL, MONTH/YEAR R END 2ND ENROLLMENT IN SCHOOL 02 (ROS ITEM)                                 NEWSCHOOL_STOP2.02~M        
+U75672.01         2023  NEWSCHOOL, MONTH/YEAR R END 2ND ENROLLMENT IN SCHOOL 02 (ROS ITEM)                                 NEWSCHOOL_STOP2.02~Y        
+U75673.00         2023  NEWSCHOOL, MONTH/YEAR R START 3RD ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START3.01~M       
+U75673.01         2023  NEWSCHOOL, MONTH/YEAR R START 3RD ENROLLMENT IN SCHOOL 01 (ROS ITEM)                               NEWSCHOOL_START3.01~Y       
+U75674.00         2023  NEWSCHOOL, MONTH/YEAR R END 3RD ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP3.01~M        
+U75674.01         2023  NEWSCHOOL, MONTH/YEAR R END 3RD ENROLLMENT IN SCHOOL 01 (ROS ITEM)                                 NEWSCHOOL_STOP3.01~Y        
+U75675.00         2023  NEWSCHOOL, NUMBER OF TIMES R ENROLLED IN NEW SCHOOL (ROS ITEM)                                     NEWSCHOOL_PERIODS.01        
+U75676.00         2023  NEWSCHOOL, NUMBER OF TIMES R ENROLLED IN NEW SCHOOL (ROS ITEM)                                     NEWSCHOOL_PERIODS.02        
+U75677.00         2023  NEWSCHOOL, NUMBER OF TIMES R ENROLLED IN NEW SCHOOL (ROS ITEM)                                     NEWSCHOOL_PERIODS.03        
+U75688.00         2023  NEWSCHOOL, PUBID OF SCHOOL 01 R HAS ATTENDED (ROS ITEM)                                            NEWSCHOOL_PUBID.01          
+U75689.00         2023  NEWSCHOOL, PUBID OF SCHOOL 02 R HAS ATTENDED (ROS ITEM)                                            NEWSCHOOL_PUBID.02          
+U75690.00         2023  NEWSCHOOL, PUBID OF SCHOOL 03 R HAS ATTENDED (ROS ITEM)                                            NEWSCHOOL_PUBID.03          
+
